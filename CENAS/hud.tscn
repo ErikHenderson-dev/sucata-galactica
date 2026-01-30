@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://djdsih824va4h"]
+
+[ext_resource type="Script" uid="uid://daku7yxdj3vm7" path="res://SCRIPTS/hud.gd" id="1_iaiia"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kis15"]
+bg_color = Color(0.54509807, 0, 0.007843138, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iaiia"]
+bg_color = Color(0.36078432, 0.6156863, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xh2pc"]
+font_size = 32
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="HUD" type="CanvasLayer" unique_id=1891339159 groups=["HUD"]]
+script = ExtResource("1_iaiia")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1602029164]
+offset_left = 16.0
+offset_top = 10.0
+offset_right = 374.0
+offset_bottom = 37.0
+theme_override_styles/background = SubResource("StyleBoxFlat_kis15")
+theme_override_styles/fill = SubResource("StyleBoxFlat_iaiia")
+max_value = 10.0
+value = 10.0
+show_percentage = false
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1676822286]
+offset_left = 923.0
+offset_top = 4.0
+offset_right = 1124.0
+offset_bottom = 49.0
+text = "Pontuação: 0"
+label_settings = SubResource("LabelSettings_xh2pc")

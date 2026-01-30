@@ -1,0 +1,10 @@
+res://CENAS/laser.tscn
+res://SCRIPTS/inimigo.gd
+res://SCRIPTS/laser.gd
+res://CENAS/fase.tscn
+res://CENAS/inimigo.tscn
+res://CENAS/hud.tscn
+res://CENAS/player.tscn
+res://SCRIPTS/player.gd
+res://SCRIPTS/meteoros.gd
+res://SCRIPTS/hud.gd

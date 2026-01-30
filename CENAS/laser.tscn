@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://kmkp7ruc0vvj"]
+
+[ext_resource type="Script" uid="uid://cdpi6v3tpojbw" path="res://SCRIPTS/laser.gd" id="1_e4s0d"]
+[ext_resource type="Texture2D" uid="uid://yag0qc52x6w7" path="res://ASSETS/PNG/Lasers/laserBlue16.png" id="1_ugktj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4s0d"]
+size = Vector2(10, 52)
+
+[node name="laser" type="Area2D" unique_id=235709157 groups=["laser"]]
+script = ExtResource("1_e4s0d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=29242313]
+texture = ExtResource("1_ugktj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=538532461 groups=["laser"]]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_e4s0d")

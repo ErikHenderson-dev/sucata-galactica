@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bu4pdiciqggv1"]
+
+[ext_resource type="Script" uid="uid://c5x27yscjcfmp" path="res://SCRIPTS/inimigo.gd" id="1_045kk"]
+[ext_resource type="Texture2D" uid="uid://dwvv1p85erv2o" path="res://ASSETS/PNG/Meteors/meteorBrown_big2.png" id="2_8dcx3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_045kk"]
+size = Vector2(113, 74)
+
+[node name="inimigo" type="Area2D" unique_id=691784521]
+script = ExtResource("1_045kk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1263329549]
+position = Vector2(1, 0)
+texture = ExtResource("2_8dcx3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2120792925]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_045kk")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

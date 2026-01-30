@@ -1,0 +1,9 @@
+CollisionShape2D
+Node2D
+CollisionPolygon2D
+Sprite2D
+Area2D
+Label
+ProgressBar
+CanvasLayer
+CharacterBody2D

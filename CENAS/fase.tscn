@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dpbek6sjcvbbm"]
+
+[ext_resource type="Script" uid="uid://gmqpc3ljwva7" path="res://SCRIPTS/meteoros.gd" id="1_1c4nq"]
+[ext_resource type="PackedScene" uid="uid://bu4pdiciqggv1" path="res://CENAS/inimigo.tscn" id="2_75uvm"]
+[ext_resource type="PackedScene" uid="uid://bb8fad8rmfjkk" path="res://CENAS/player.tscn" id="3_75uvm"]
+
+[node name="fase" type="Node2D" unique_id=895712617]
+
+[node name="meteoros" type="Node2D" parent="." unique_id=1541318703]
+script = ExtResource("1_1c4nq")
+pre_inimigo = ExtResource("2_75uvm")
+
+[node name="player" parent="." unique_id=955024056 instance=ExtResource("3_75uvm")]
