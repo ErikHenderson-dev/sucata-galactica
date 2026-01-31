@@ -16,7 +16,6 @@ laser = ExtResource("2_8w3h7")
 texture = ExtResource("1_olnv3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=9560568]
-position = Vector2(-1.5, -1.5)
 shape = SubResource("RectangleShape2D_8w3h7")
 
 [node name="HUD" parent="." unique_id=1891339159 instance=ExtResource("3_8w3h7")]

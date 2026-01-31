@@ -17,10 +17,10 @@ shadow_color = Color(0, 0, 0, 1)
 script = ExtResource("1_iaiia")
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1602029164]
-offset_left = 16.0
-offset_top = 10.0
-offset_right = 374.0
-offset_bottom = 37.0
+offset_left = 23.0
+offset_top = 19.0
+offset_right = 381.0
+offset_bottom = 46.0
 theme_override_styles/background = SubResource("StyleBoxFlat_kis15")
 theme_override_styles/fill = SubResource("StyleBoxFlat_iaiia")
 max_value = 10.0
@@ -28,9 +28,9 @@ value = 10.0
 show_percentage = false
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=1676822286]
-offset_left = 923.0
-offset_top = 4.0
-offset_right = 1124.0
-offset_bottom = 49.0
+offset_left = 1673.0
+offset_top = 10.0
+offset_right = 1874.0
+offset_bottom = 55.0
 text = "Pontuação: 0"
 label_settings = SubResource("LabelSettings_xh2pc")

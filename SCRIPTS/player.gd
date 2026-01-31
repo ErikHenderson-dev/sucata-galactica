@@ -41,11 +41,11 @@ func atirar():
 
 func take_damage(amount: int):
 	vida -= amount
-	print("Vida: ", vida)
+	#print("Vida: ", vida)
 	
 	# Atualiza a barra APENAS se ela existir
 	if barra_de_vida != null:
 		barra_de_vida.value = vida
 	
 	if vida <= 0:
-		get_tree().reload_current_scene()
+		get_tree().change_scene_to_file("res://CENAS/game_over.tscn")

@@ -11,8 +11,15 @@ config_version=5
 [application]
 
 config/name="Sucata Galáctica"
+run/main_scene="uid://dkysx47ahuge"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
 
 [global_group]
 

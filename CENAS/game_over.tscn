@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b6dhed5gmivt0"]
+
+[ext_resource type="Script" uid="uid://dw2udv6oq65hq" path="res://SCRIPTS/game_over.gd" id="1_v8xm6"]
+[ext_resource type="Texture2D" uid="uid://cvpi23pmwbmgd" path="res://ASSETS/Backgrounds/sucata_galatica-gameover.png" id="2_uca8m"]
+
+[node name="game_over" type="Control" unique_id=1022468441]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v8xm6")
+
+[node name="SucataGalaticaGameover" type="Sprite2D" parent="." unique_id=2074809662]
+position = Vector2(928.25006, 541)
+scale = Vector2(1.9331056, 1.0605469)
+texture = ExtResource("2_uca8m")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=913045210]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -202.0
+offset_top = -155.0
+offset_right = 196.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="restart_game" type="Button" parent="VBoxContainer" unique_id=1689472394]
+layout_mode = 2
+text = "RESTART GAME"
+
+[node name="menu" type="Button" parent="VBoxContainer" unique_id=324224647]
+layout_mode = 2
+text = "MENU"
+
+[connection signal="pressed" from="VBoxContainer/restart_game" to="." method="_on_restart_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/menu" to="." method="_on_menu_pressed"]
